@@ -1,0 +1,18 @@
+[
+  {
+    "question": "Why did Cloud revenue underperform in March 2026?",
+    "expected_source": "FIN-2026-03-CLOUD"
+  },
+  {
+    "question": "What are the risks for Data & AI?",
+    "expected_source": "FIN-2026-Q2-AI"
+  },
+  {
+    "question": "What affected Security revenue?",
+    "expected_source": "FIN-2026-Q2-SEC"
+  },
+  {
+    "question": "Why was Productivity softer in Europe?",
+    "expected_source": "FIN-2026-Q2-PROD"
+  }
+]

@@ -1,0 +1,433 @@
+record_id,month,region,business_unit,product,actual_revenue,forecast_revenue
+1,2025-01-01,North America,Cloud,Compute,1656139.43,1562155.83
+2,2025-01-01,North America,Cloud,Storage,1561687.6,1513302.45
+3,2025-01-01,North America,Data & AI,Analytics,1494482.97,1536285.05
+4,2025-01-01,North America,Data & AI,AI Platform,1530358.17,1455832.86
+5,2025-01-01,North America,Security,Identity,1066508.09,1006648.87
+6,2025-01-01,North America,Security,Threat Protection,1031380.64,1037255.58
+7,2025-01-01,North America,Productivity,Collaboration,1109094.91,1071218.09
+8,2025-01-01,North America,Productivity,Automation,1228777.81,1242100.7
+9,2025-01-01,Europe,Cloud,Compute,1176129.04,1195658.12
+10,2025-01-01,Europe,Cloud,Storage,1292155.32,1215717.67
+11,2025-01-01,Europe,Data & AI,Analytics,1147950.17,1183258.97
+12,2025-01-01,Europe,Data & AI,AI Platform,1066427.23,1023996.58
+13,2025-01-01,Europe,Security,Identity,880844.88,866537.57
+14,2025-01-01,Europe,Security,Threat Protection,767316.13,730924.72
+15,2025-01-01,Europe,Productivity,Collaboration,962706.38,980501.41
+16,2025-01-01,Europe,Productivity,Automation,956816.16,990175.68
+17,2025-01-01,Asia Pacific,Cloud,Compute,1368687.87,1459712.52
+18,2025-01-01,Asia Pacific,Cloud,Storage,1334353.53,1350052.58
+19,2025-01-01,Asia Pacific,Data & AI,Analytics,1273351.66,1299337.67
+20,2025-01-01,Asia Pacific,Data & AI,AI Platform,1279603.31,1298868.73
+21,2025-01-01,Asia Pacific,Security,Identity,936894.01,886261.61
+22,2025-01-01,Asia Pacific,Security,Threat Protection,867703.89,848285.06
+23,2025-01-01,Asia Pacific,Productivity,Collaboration,940228.85,912269.09
+24,2025-01-01,Asia Pacific,Productivity,Automation,943649.51,921130.79
+25,2025-02-01,North America,Cloud,Compute,1668962.49,1647980.6
+26,2025-02-01,North America,Cloud,Storage,1599570.5,1547162.03
+27,2025-02-01,North America,Data & AI,Analytics,1397864.29,1484203.51
+28,2025-02-01,North America,Data & AI,AI Platform,1486391.58,1514911.02
+29,2025-02-01,North America,Security,Identity,1031699.2,1067588.39
+30,2025-02-01,North America,Security,Threat Protection,1030351.25,1019356.59
+31,2025-02-01,North America,Productivity,Collaboration,1304771.72,1335042.38
+32,2025-02-01,North America,Productivity,Automation,1221025.47,1256435.03
+33,2025-02-01,Europe,Cloud,Compute,1309561.91,1363096.79
+34,2025-02-01,Europe,Cloud,Storage,1187639.84,1121337.51
+35,2025-02-01,Europe,Data & AI,Analytics,1070935.8,1043954.98
+36,2025-02-01,Europe,Data & AI,AI Platform,1052490.21,1118353.21
+37,2025-02-01,Europe,Security,Identity,877479.5,860726.77
+38,2025-02-01,Europe,Security,Threat Protection,848223.56,840956.11
+39,2025-02-01,Europe,Productivity,Collaboration,980594.87,980252.39
+40,2025-02-01,Europe,Productivity,Automation,885005.41,860279.75
+41,2025-02-01,Asia Pacific,Cloud,Compute,1385612.91,1349803.69
+42,2025-02-01,Asia Pacific,Cloud,Storage,1390710.21,1469587.09
+43,2025-02-01,Asia Pacific,Data & AI,Analytics,1200048.13,1162260.65
+44,2025-02-01,Asia Pacific,Data & AI,AI Platform,1316773.87,1324988.45
+45,2025-02-01,Asia Pacific,Security,Identity,854884.85,808828.04
+46,2025-02-01,Asia Pacific,Security,Threat Protection,857627.62,876124.92
+47,2025-02-01,Asia Pacific,Productivity,Collaboration,1063899.11,1058452.8
+48,2025-02-01,Asia Pacific,Productivity,Automation,945419.13,935596.7
+49,2025-03-01,North America,Cloud,Compute,1777737.91,1793355.09
+50,2025-03-01,North America,Cloud,Storage,1771138.57,1863063.08
+51,2025-03-01,North America,Data & AI,Analytics,1349569.31,1395041.48
+52,2025-03-01,North America,Data & AI,AI Platform,1506563.84,1521337.42
+53,2025-03-01,North America,Security,Identity,1057035.85,1081691.25
+54,2025-03-01,North America,Security,Threat Protection,1029757.49,1026173.4
+55,2025-03-01,North America,Productivity,Collaboration,1210966.87,1288463.99
+56,2025-03-01,North America,Productivity,Automation,1293366.49,1260050.12
+57,2025-03-01,Europe,Cloud,Compute,1251837.38,1205800.74
+58,2025-03-01,Europe,Cloud,Storage,1334359.12,1405303.55
+59,2025-03-01,Europe,Data & AI,Analytics,1076758.66,1101592.41
+60,2025-03-01,Europe,Data & AI,AI Platform,1132039.14,1086609.39
+61,2025-03-01,Europe,Security,Identity,869529.6,878328.61
+62,2025-03-01,Europe,Security,Threat Protection,871681.32,879479.36
+63,2025-03-01,Europe,Productivity,Collaboration,853108.84,837872.56
+64,2025-03-01,Europe,Productivity,Automation,855913.41,907938.24
+65,2025-03-01,Asia Pacific,Cloud,Compute,1467312.66,1537914.64
+66,2025-03-01,Asia Pacific,Cloud,Storage,1340871.94,1270516.76
+67,2025-03-01,Asia Pacific,Data & AI,Analytics,1304137.77,1386433.34
+68,2025-03-01,Asia Pacific,Data & AI,AI Platform,1148232.51,1151882.47
+69,2025-03-01,Asia Pacific,Security,Identity,858748.17,892134.83
+70,2025-03-01,Asia Pacific,Security,Threat Protection,961549.51,919905.65
+71,2025-03-01,Asia Pacific,Productivity,Collaboration,1020747.1,1032459.63
+72,2025-03-01,Asia Pacific,Productivity,Automation,986276.81,1038960.06
+73,2025-04-01,North America,Cloud,Compute,1640079.29,1586832.09
+74,2025-04-01,North America,Cloud,Storage,1670940.18,1729241.02
+75,2025-04-01,North America,Data & AI,Analytics,1405423.84,1378050.56
+76,2025-04-01,North America,Data & AI,AI Platform,1592934.47,1631936.11
+77,2025-04-01,North America,Security,Identity,1096036.29,1104020.76
+78,2025-04-01,North America,Security,Threat Protection,1039872.26,1007855.28
+79,2025-04-01,North America,Productivity,Collaboration,1198135.24,1217880.67
+80,2025-04-01,North America,Productivity,Automation,1176886.58,1139965.6
+81,2025-04-01,Europe,Cloud,Compute,1175356.3,1201265.13
+82,2025-04-01,Europe,Cloud,Storage,1207248.79,1276912.6
+83,2025-04-01,Europe,Data & AI,Analytics,1186307.94,1126057.08
+84,2025-04-01,Europe,Data & AI,AI Platform,1074736.65,1103719.2
+85,2025-04-01,Europe,Security,Identity,802853.07,768491.4
+86,2025-04-01,Europe,Security,Threat Protection,899945.09,912756.35
+87,2025-04-01,Europe,Productivity,Collaboration,930712.46,969802.87
+88,2025-04-01,Europe,Productivity,Automation,980791.71,946222.03
+89,2025-04-01,Asia Pacific,Cloud,Compute,1304866.57,1299694.93
+90,2025-04-01,Asia Pacific,Cloud,Storage,1377764.95,1378747.58
+91,2025-04-01,Asia Pacific,Data & AI,Analytics,1285282.78,1320676.12
+92,2025-04-01,Asia Pacific,Data & AI,AI Platform,1335885.98,1272824.58
+93,2025-04-01,Asia Pacific,Security,Identity,915391.92,900845.73
+94,2025-04-01,Asia Pacific,Security,Threat Protection,983689.93,956466.63
+95,2025-04-01,Asia Pacific,Productivity,Collaboration,981987.82,980337.84
+96,2025-04-01,Asia Pacific,Productivity,Automation,1020286.1,996014.38
+97,2025-05-01,North America,Cloud,Compute,1606988.16,1703446.86
+98,2025-05-01,North America,Cloud,Storage,1658768.14,1744983.25
+99,2025-05-01,North America,Data & AI,Analytics,1499981.45,1419847.17
+100,2025-05-01,North America,Data & AI,AI Platform,1606869.17,1685097.32
+101,2025-05-01,North America,Security,Identity,1199743.97,1272241.75
+102,2025-05-01,North America,Security,Threat Protection,1178263.11,1133041.9
+103,2025-05-01,North America,Productivity,Collaboration,1237151.2,1197299.03
+104,2025-05-01,North America,Productivity,Automation,1220366.39,1156446.78
+105,2025-05-01,Europe,Cloud,Compute,1247603.96,1332553.5
+106,2025-05-01,Europe,Cloud,Storage,1224445.11,1275785.09
+107,2025-05-01,Europe,Data & AI,Analytics,1122739.18,1117115.35
+108,2025-05-01,Europe,Data & AI,AI Platform,1213627.42,1297859.17
+109,2025-05-01,Europe,Security,Identity,855728.07,884303.47
+110,2025-05-01,Europe,Security,Threat Protection,801314.0,784143.45
+111,2025-05-01,Europe,Productivity,Collaboration,1013073.87,1028567.26
+112,2025-05-01,Europe,Productivity,Automation,948762.36,984091.26
+113,2025-05-01,Asia Pacific,Cloud,Compute,1306528.56,1327358.66
+114,2025-05-01,Asia Pacific,Cloud,Storage,1406801.3,1478342.19
+115,2025-05-01,Asia Pacific,Data & AI,Analytics,1181410.93,1258085.99
+116,2025-05-01,Asia Pacific,Data & AI,AI Platform,1165947.67,1124156.89
+117,2025-05-01,Asia Pacific,Security,Identity,951694.35,978130.17
+118,2025-05-01,Asia Pacific,Security,Threat Protection,897723.13,857850.99
+119,2025-05-01,Asia Pacific,Productivity,Collaboration,1106643.72,1075666.55
+120,2025-05-01,Asia Pacific,Productivity,Automation,1057352.18,1079048.62
+121,2025-06-01,North America,Cloud,Compute,1665690.73,1692137.56
+122,2025-06-01,North America,Cloud,Storage,1693651.33,1797830.9
+123,2025-06-01,North America,Data & AI,Analytics,1429022.21,1476329.89
+124,2025-06-01,North America,Data & AI,AI Platform,1437284.63,1424998.95
+125,2025-06-01,North America,Security,Identity,1155904.24,1131629.81
+126,2025-06-01,North America,Security,Threat Protection,1091911.9,1133123.25
+127,2025-06-01,North America,Productivity,Collaboration,1164508.62,1164016.17
+128,2025-06-01,North America,Productivity,Automation,1349690.89,1443484.33
+129,2025-06-01,Europe,Cloud,Compute,1194933.1,1156348.78
+130,2025-06-01,Europe,Cloud,Storage,1234319.13,1310012.16
+131,2025-06-01,Europe,Data & AI,Analytics,1209469.63,1275150.03
+132,2025-06-01,Europe,Data & AI,AI Platform,1116201.74,1072119.68
+133,2025-06-01,Europe,Security,Identity,900656.31,928991.13
+134,2025-06-01,Europe,Security,Threat Protection,870277.52,929752.54
+135,2025-06-01,Europe,Productivity,Collaboration,973404.4,915990.09
+136,2025-06-01,Europe,Productivity,Automation,998199.83,977157.02
+137,2025-06-01,Asia Pacific,Cloud,Compute,1454556.56,1544827.65
+138,2025-06-01,Asia Pacific,Cloud,Storage,1334557.22,1274509.79
+139,2025-06-01,Asia Pacific,Data & AI,Analytics,1180778.45,1194852.24
+140,2025-06-01,Asia Pacific,Data & AI,AI Platform,1214105.4,1236721.61
+141,2025-06-01,Asia Pacific,Security,Identity,977902.96,945111.58
+142,2025-06-01,Asia Pacific,Security,Threat Protection,965296.78,940505.94
+143,2025-06-01,Asia Pacific,Productivity,Collaboration,1048073.35,1108540.63
+144,2025-06-01,Asia Pacific,Productivity,Automation,1108145.42,1054953.11
+145,2025-07-01,North America,Cloud,Compute,1680200.38,1639822.53
+146,2025-07-01,North America,Cloud,Storage,1565884.99,1628904.82
+147,2025-07-01,North America,Data & AI,Analytics,1545170.47,1505079.76
+148,2025-07-01,North America,Data & AI,AI Platform,1570358.58,1588760.76
+149,2025-07-01,North America,Security,Identity,1120879.51,1055035.76
+150,2025-07-01,North America,Security,Threat Protection,1056932.25,1114856.18
+151,2025-07-01,North America,Productivity,Collaboration,1341432.0,1356089.48
+152,2025-07-01,North America,Productivity,Automation,1327454.36,1348330.23
+153,2025-07-01,Europe,Cloud,Compute,1219971.16,1166985.27
+154,2025-07-01,Europe,Cloud,Storage,1253099.85,1324360.62
+155,2025-07-01,Europe,Data & AI,Analytics,1203564.81,1266019.4
+156,2025-07-01,Europe,Data & AI,AI Platform,1222465.96,1182503.49
+157,2025-07-01,Europe,Security,Identity,827301.55,788718.83
+158,2025-07-01,Europe,Security,Threat Protection,900466.46,949935.85
+159,2025-07-01,Europe,Productivity,Collaboration,943255.52,962767.7
+160,2025-07-01,Europe,Productivity,Automation,904672.04,959752.58
+161,2025-07-01,Asia Pacific,Cloud,Compute,1512194.11,1613370.16
+162,2025-07-01,Asia Pacific,Cloud,Storage,1499886.89,1581756.88
+163,2025-07-01,Asia Pacific,Data & AI,Analytics,1173510.51,1215467.47
+164,2025-07-01,Asia Pacific,Data & AI,AI Platform,1235977.94,1311380.09
+165,2025-07-01,Asia Pacific,Security,Identity,998623.54,1050879.83
+166,2025-07-01,Asia Pacific,Security,Threat Protection,999921.18,974607.92
+167,2025-07-01,Asia Pacific,Productivity,Collaboration,1107065.15,1056198.2
+168,2025-07-01,Asia Pacific,Productivity,Automation,1121424.21,1179308.9
+169,2025-08-01,North America,Cloud,Compute,1638358.02,1713978.49
+170,2025-08-01,North America,Cloud,Storage,1703610.38,1668984.18
+171,2025-08-01,North America,Data & AI,Analytics,1596017.05,1547478.04
+172,2025-08-01,North America,Data & AI,AI Platform,1407850.34,1358726.03
+173,2025-08-01,North America,Security,Identity,1111592.55,1169802.07
+174,2025-08-01,North America,Security,Threat Protection,1228384.68,1199255.07
+175,2025-08-01,North America,Productivity,Collaboration,1298749.09,1288304.8
+176,2025-08-01,North America,Productivity,Automation,1367769.62,1381047.99
+177,2025-08-01,Europe,Cloud,Compute,1394593.56,1331829.08
+178,2025-08-01,Europe,Cloud,Storage,1401090.62,1349549.85
+179,2025-08-01,Europe,Data & AI,Analytics,1243956.12,1212248.46
+180,2025-08-01,Europe,Data & AI,AI Platform,1085669.79,1081862.66
+181,2025-08-01,Europe,Security,Identity,900445.2,883136.89
+182,2025-08-01,Europe,Security,Threat Protection,883441.84,889170.96
+183,2025-08-01,Europe,Productivity,Collaboration,947470.5,961641.29
+184,2025-08-01,Europe,Productivity,Automation,927321.31,957127.35
+185,2025-08-01,Asia Pacific,Cloud,Compute,1325355.32,1405307.08
+186,2025-08-01,Asia Pacific,Cloud,Storage,1449040.45,1497620.83
+187,2025-08-01,Asia Pacific,Data & AI,Analytics,1329717.57,1365861.56
+188,2025-08-01,Asia Pacific,Data & AI,AI Platform,1252349.08,1188600.25
+189,2025-08-01,Asia Pacific,Security,Identity,985350.06,968526.2
+190,2025-08-01,Asia Pacific,Security,Threat Protection,931533.87,978335.98
+191,2025-08-01,Asia Pacific,Productivity,Collaboration,1104309.42,1081165.18
+192,2025-08-01,Asia Pacific,Productivity,Automation,1034247.18,1027101.65
+193,2025-09-01,North America,Cloud,Compute,1701015.66,1664333.56
+194,2025-09-01,North America,Cloud,Storage,1624952.53,1616272.07
+195,2025-09-01,North America,Data & AI,Analytics,1644223.78,1690346.44
+196,2025-09-01,North America,Data & AI,AI Platform,1634993.49,1667721.06
+197,2025-09-01,North America,Security,Identity,1115311.08,1127838.07
+198,2025-09-01,North America,Security,Threat Protection,1059914.82,1035853.47
+199,2025-09-01,North America,Productivity,Collaboration,1265641.09,1285129.46
+200,2025-09-01,North America,Productivity,Automation,1311683.71,1312271.96
+201,2025-09-01,Europe,Cloud,Compute,1301126.34,1259205.59
+202,2025-09-01,Europe,Cloud,Storage,1307645.75,1382382.29
+203,2025-09-01,Europe,Data & AI,Analytics,1222650.79,1176263.28
+204,2025-09-01,Europe,Data & AI,AI Platform,1089809.11,1097447.32
+205,2025-09-01,Europe,Security,Identity,894142.78,879456.01
+206,2025-09-01,Europe,Security,Threat Protection,920125.78,954766.63
+207,2025-09-01,Europe,Productivity,Collaboration,999695.3,968907.97
+208,2025-09-01,Europe,Productivity,Automation,925970.18,873352.2
+209,2025-09-01,Asia Pacific,Cloud,Compute,1392261.42,1394722.55
+210,2025-09-01,Asia Pacific,Cloud,Storage,1532744.2,1455291.07
+211,2025-09-01,Asia Pacific,Data & AI,Analytics,1272577.34,1300407.97
+212,2025-09-01,Asia Pacific,Data & AI,AI Platform,1227159.7,1264620.04
+213,2025-09-01,Asia Pacific,Security,Identity,966809.42,939466.1
+214,2025-09-01,Asia Pacific,Security,Threat Protection,991842.27,933046.68
+215,2025-09-01,Asia Pacific,Productivity,Collaboration,1118373.92,1163227.43
+216,2025-09-01,Asia Pacific,Productivity,Automation,1007520.43,1002753.85
+217,2025-10-01,North America,Cloud,Compute,1651189.06,1757749.52
+218,2025-10-01,North America,Cloud,Storage,1746503.75,1653115.38
+219,2025-10-01,North America,Data & AI,Analytics,1485881.43,1560597.08
+220,2025-10-01,North America,Data & AI,AI Platform,1537216.46,1605137.08
+221,2025-10-01,North America,Security,Identity,1192129.24,1273701.9
+222,2025-10-01,North America,Security,Threat Protection,1178731.22,1253586.72
+223,2025-10-01,North America,Productivity,Collaboration,1370790.31,1397719.22
+224,2025-10-01,North America,Productivity,Automation,1335258.15,1342763.85
+225,2025-10-01,Europe,Cloud,Compute,1393543.44,1409183.67
+226,2025-10-01,Europe,Cloud,Storage,1407655.33,1459281.38
+227,2025-10-01,Europe,Data & AI,Analytics,1171712.8,1140890.78
+228,2025-10-01,Europe,Data & AI,AI Platform,1128901.22,1154748.52
+229,2025-10-01,Europe,Security,Identity,919886.94,927033.52
+230,2025-10-01,Europe,Security,Threat Protection,900254.04,878375.77
+231,2025-10-01,Europe,Productivity,Collaboration,914122.35,893229.77
+232,2025-10-01,Europe,Productivity,Automation,944590.32,927174.19
+233,2025-10-01,Asia Pacific,Cloud,Compute,1472257.93,1410406.36
+234,2025-10-01,Asia Pacific,Cloud,Storage,1399959.71,1442257.36
+235,2025-10-01,Asia Pacific,Data & AI,Analytics,1343265.75,1273885.74
+236,2025-10-01,Asia Pacific,Data & AI,AI Platform,1281095.94,1294597.98
+237,2025-10-01,Asia Pacific,Security,Identity,962097.55,930241.03
+238,2025-10-01,Asia Pacific,Security,Threat Protection,962779.32,1018263.33
+239,2025-10-01,Asia Pacific,Productivity,Collaboration,1098177.35,1131581.7
+240,2025-10-01,Asia Pacific,Productivity,Automation,1145448.77,1190725.26
+241,2025-11-01,North America,Cloud,Compute,1721410.99,1619445.78
+242,2025-11-01,North America,Cloud,Storage,1713373.87,1778399.44
+243,2025-11-01,North America,Data & AI,Analytics,1648220.61,1753617.63
+244,2025-11-01,North America,Data & AI,AI Platform,1539787.71,1597032.46
+245,2025-11-01,North America,Security,Identity,1178635.97,1200349.79
+246,2025-11-01,North America,Security,Threat Protection,1117684.84,1082505.5
+247,2025-11-01,North America,Productivity,Collaboration,1286653.88,1214309.49
+248,2025-11-01,North America,Productivity,Automation,1265914.95,1301725.71
+249,2025-11-01,Europe,Cloud,Compute,1313380.41,1262757.23
+250,2025-11-01,Europe,Cloud,Storage,1326840.8,1269244.78
+251,2025-11-01,Europe,Data & AI,Analytics,1208791.66,1140501.74
+252,2025-11-01,Europe,Data & AI,AI Platform,1165496.07,1181079.87
+253,2025-11-01,Europe,Security,Identity,821919.86,841282.2
+254,2025-11-01,Europe,Security,Threat Protection,837370.24,837387.65
+255,2025-11-01,Europe,Productivity,Collaboration,916908.99,907082.94
+256,2025-11-01,Europe,Productivity,Automation,942419.26,925917.45
+257,2025-11-01,Asia Pacific,Cloud,Compute,1535816.77,1519362.66
+258,2025-11-01,Asia Pacific,Cloud,Storage,1533642.06,1607487.17
+259,2025-11-01,Asia Pacific,Data & AI,Analytics,1258460.26,1196352.49
+260,2025-11-01,Asia Pacific,Data & AI,AI Platform,1209631.98,1221878.87
+261,2025-11-01,Asia Pacific,Security,Identity,1061409.51,1046013.6
+262,2025-11-01,Asia Pacific,Security,Threat Protection,1006409.86,1048236.55
+263,2025-11-01,Asia Pacific,Productivity,Collaboration,1118514.57,1161074.41
+264,2025-11-01,Asia Pacific,Productivity,Automation,1170556.16,1130659.97
+265,2025-12-01,North America,Cloud,Compute,1632786.73,1567164.55
+266,2025-12-01,North America,Cloud,Storage,1662735.49,1707678.64
+267,2025-12-01,North America,Data & AI,Analytics,1588089.63,1537803.39
+268,2025-12-01,North America,Data & AI,AI Platform,1622169.43,1686564.29
+269,2025-12-01,North America,Security,Identity,1116331.74,1137477.49
+270,2025-12-01,North America,Security,Threat Protection,1225768.69,1170473.38
+271,2025-12-01,North America,Productivity,Collaboration,1376925.53,1466995.32
+272,2025-12-01,North America,Productivity,Automation,1227857.5,1158284.88
+273,2025-12-01,Europe,Cloud,Compute,1303621.48,1340194.77
+274,2025-12-01,Europe,Cloud,Storage,1442589.89,1430421.75
+275,2025-12-01,Europe,Data & AI,Analytics,1235821.18,1173881.26
+276,2025-12-01,Europe,Data & AI,AI Platform,1231156.94,1257677.92
+277,2025-12-01,Europe,Security,Identity,838966.02,872879.14
+278,2025-12-01,Europe,Security,Threat Protection,946260.28,963343.6
+279,2025-12-01,Europe,Productivity,Collaboration,935235.59,998737.86
+280,2025-12-01,Europe,Productivity,Automation,1040622.68,1025155.37
+281,2025-12-01,Asia Pacific,Cloud,Compute,1468516.43,1451150.07
+282,2025-12-01,Asia Pacific,Cloud,Storage,1486956.8,1463700.87
+283,2025-12-01,Asia Pacific,Data & AI,Analytics,1394337.22,1459735.85
+284,2025-12-01,Asia Pacific,Data & AI,AI Platform,1237139.51,1317432.82
+285,2025-12-01,Asia Pacific,Security,Identity,1011844.49,1060141.8
+286,2025-12-01,Asia Pacific,Security,Threat Protection,1023209.63,1019744.36
+287,2025-12-01,Asia Pacific,Productivity,Collaboration,1141562.94,1216348.53
+288,2025-12-01,Asia Pacific,Productivity,Automation,1059919.79,1107686.02
+289,2026-01-01,North America,Cloud,Compute,1629894.42,1634547.24
+290,2026-01-01,North America,Cloud,Storage,1603300.91,1659470.0
+291,2026-01-01,North America,Data & AI,Analytics,1386638.33,1456972.39
+292,2026-01-01,North America,Data & AI,AI Platform,1516200.43,1442310.18
+293,2026-01-01,North America,Security,Identity,1145945.87,1113518.18
+294,2026-01-01,North America,Security,Threat Protection,1073901.62,1094674.23
+295,2026-01-01,North America,Productivity,Collaboration,1176765.95,1110550.5
+296,2026-01-01,North America,Productivity,Automation,1267382.94,1221299.86
+297,2026-01-01,Europe,Cloud,Compute,1174489.91,1225836.51
+298,2026-01-01,Europe,Cloud,Storage,1199748.03,1265064.23
+299,2026-01-01,Europe,Data & AI,Analytics,1129628.08,1102420.89
+300,2026-01-01,Europe,Data & AI,AI Platform,1008625.5,1072419.18
+301,2026-01-01,Europe,Security,Identity,766379.38,792137.16
+302,2026-01-01,Europe,Security,Threat Protection,819299.95,850893.31
+303,2026-01-01,Europe,Productivity,Collaboration,939813.71,962338.58
+304,2026-01-01,Europe,Productivity,Automation,910660.65,949893.07
+305,2026-01-01,Asia Pacific,Cloud,Compute,1272196.32,1232513.38
+306,2026-01-01,Asia Pacific,Cloud,Storage,1402557.43,1374235.29
+307,2026-01-01,Asia Pacific,Data & AI,Analytics,1225383.94,1227251.26
+308,2026-01-01,Asia Pacific,Data & AI,AI Platform,1215584.51,1209890.1
+309,2026-01-01,Asia Pacific,Security,Identity,942898.02,926871.46
+310,2026-01-01,Asia Pacific,Security,Threat Protection,936644.8,913433.93
+311,2026-01-01,Asia Pacific,Productivity,Collaboration,967906.38,925013.87
+312,2026-01-01,Asia Pacific,Productivity,Automation,958419.99,915810.67
+313,2026-02-01,North America,Cloud,Compute,1642873.41,1707084.54
+314,2026-02-01,North America,Cloud,Storage,1551210.76,1501773.68
+315,2026-02-01,North America,Data & AI,Analytics,1448329.02,1497856.15
+316,2026-02-01,North America,Data & AI,AI Platform,1562725.34,1575544.06
+317,2026-02-01,North America,Security,Identity,1051189.69,1001855.67
+318,2026-02-01,North America,Security,Threat Protection,1035703.05,1004189.51
+319,2026-02-01,North America,Productivity,Collaboration,1147939.88,1081174.88
+320,2026-02-01,North America,Productivity,Automation,1216608.55,1186996.88
+321,2026-02-01,Europe,Cloud,Compute,1335670.91,1351614.37
+322,2026-02-01,Europe,Cloud,Storage,1280673.73,1224857.27
+323,2026-02-01,Europe,Data & AI,Analytics,1168576.69,1173033.91
+324,2026-02-01,Europe,Data & AI,AI Platform,1169328.59,1186433.94
+325,2026-02-01,Europe,Security,Identity,823587.47,821331.62
+326,2026-02-01,Europe,Security,Threat Protection,785842.68,743940.74
+327,2026-02-01,Europe,Productivity,Collaboration,984496.33,986568.5
+328,2026-02-01,Europe,Productivity,Automation,966994.81,959347.78
+329,2026-02-01,Asia Pacific,Cloud,Compute,1278632.98,1306542.9
+330,2026-02-01,Asia Pacific,Cloud,Storage,1274138.26,1222402.75
+331,2026-02-01,Asia Pacific,Data & AI,Analytics,1231943.07,1206686.53
+332,2026-02-01,Asia Pacific,Data & AI,AI Platform,1316067.53,1257369.21
+333,2026-02-01,Asia Pacific,Security,Identity,953464.37,971409.8
+334,2026-02-01,Asia Pacific,Security,Threat Protection,957313.29,927961.42
+335,2026-02-01,Asia Pacific,Productivity,Collaboration,1020070.84,1018608.95
+336,2026-02-01,Asia Pacific,Productivity,Automation,1007085.06,1059273.89
+337,2026-03-01,North America,Cloud,Compute,1456429.09,1792278.82
+338,2026-03-01,North America,Cloud,Storage,1376692.36,1762551.66
+339,2026-03-01,North America,Data & AI,Analytics,1520238.52,1616297.41
+340,2026-03-01,North America,Data & AI,AI Platform,1395552.24,1350103.67
+341,2026-03-01,North America,Security,Identity,1126184.02,1081606.75
+342,2026-03-01,North America,Security,Threat Protection,1040695.56,988409.39
+343,2026-03-01,North America,Productivity,Collaboration,1122922.3,1121311.45
+344,2026-03-01,North America,Productivity,Automation,1238311.95,1210900.31
+345,2026-03-01,Europe,Cloud,Compute,982311.91,1273245.6
+346,2026-03-01,Europe,Cloud,Storage,1059746.17,1329845.47
+347,2026-03-01,Europe,Data & AI,Analytics,1145998.71,1214882.9
+348,2026-03-01,Europe,Data & AI,AI Platform,1163879.84,1188621.06
+349,2026-03-01,Europe,Security,Identity,856000.64,908539.31
+350,2026-03-01,Europe,Security,Threat Protection,824484.79,833383.55
+351,2026-03-01,Europe,Productivity,Collaboration,949101.91,1004238.55
+352,2026-03-01,Europe,Productivity,Automation,975656.39,926174.29
+353,2026-03-01,Asia Pacific,Cloud,Compute,1073814.38,1321825.2
+354,2026-03-01,Asia Pacific,Cloud,Storage,1179642.56,1502486.02
+355,2026-03-01,Asia Pacific,Data & AI,Analytics,1188166.68,1136084.55
+356,2026-03-01,Asia Pacific,Data & AI,AI Platform,1266884.58,1306114.14
+357,2026-03-01,Asia Pacific,Security,Identity,987646.26,992645.12
+358,2026-03-01,Asia Pacific,Security,Threat Protection,921404.35,875755.62
+359,2026-03-01,Asia Pacific,Productivity,Collaboration,949351.89,945709.92
+360,2026-03-01,Asia Pacific,Productivity,Automation,995666.43,968333.22
+361,2026-04-01,North America,Cloud,Compute,1551923.73,1652873.95
+362,2026-04-01,North America,Cloud,Storage,1749757.48,1775611.7
+363,2026-04-01,North America,Data & AI,Analytics,1582457.69,1693141.76
+364,2026-04-01,North America,Data & AI,AI Platform,1516686.02,1478824.13
+365,2026-04-01,North America,Security,Identity,1025565.83,1064860.34
+366,2026-04-01,North America,Security,Threat Protection,1101775.11,1128984.8
+367,2026-04-01,North America,Productivity,Collaboration,1311883.12,1264122.17
+368,2026-04-01,North America,Productivity,Automation,1246792.87,1274873.16
+369,2026-04-01,Europe,Cloud,Compute,1260309.3,1199639.92
+370,2026-04-01,Europe,Cloud,Storage,1231280.78,1210755.44
+371,2026-04-01,Europe,Data & AI,Analytics,1152295.83,1211645.18
+372,2026-04-01,Europe,Data & AI,AI Platform,1091212.89,1124143.05
+373,2026-04-01,Europe,Security,Identity,812811.74,863917.41
+374,2026-04-01,Europe,Security,Threat Protection,883529.5,893701.19
+375,2026-04-01,Europe,Productivity,Collaboration,928043.4,910305.92
+376,2026-04-01,Europe,Productivity,Automation,908367.41,968432.31
+377,2026-04-01,Asia Pacific,Cloud,Compute,1373434.63,1382907.92
+378,2026-04-01,Asia Pacific,Cloud,Storage,1503754.15,1542093.64
+379,2026-04-01,Asia Pacific,Data & AI,Analytics,1248289.48,1240452.95
+380,2026-04-01,Asia Pacific,Data & AI,AI Platform,1177864.37,1162589.02
+381,2026-04-01,Asia Pacific,Security,Identity,968033.82,988655.97
+382,2026-04-01,Asia Pacific,Security,Threat Protection,968561.6,936078.53
+383,2026-04-01,Asia Pacific,Productivity,Collaboration,1041336.6,1104438.95
+384,2026-04-01,Asia Pacific,Productivity,Automation,1022969.85,1054449.19
+385,2026-05-01,North America,Cloud,Compute,1572602.76,1677195.13
+386,2026-05-01,North America,Cloud,Storage,1703160.19,1653953.62
+387,2026-05-01,North America,Data & AI,Analytics,1406666.67,1422996.77
+388,2026-05-01,North America,Data & AI,AI Platform,1500440.02,1428594.74
+389,2026-05-01,North America,Security,Identity,1203897.43,1274543.2
+390,2026-05-01,North America,Security,Threat Protection,1109116.14,1059506.04
+391,2026-05-01,North America,Productivity,Collaboration,1305897.21,1312150.91
+392,2026-05-01,North America,Productivity,Automation,1282974.1,1290868.7
+393,2026-05-01,Europe,Cloud,Compute,1226118.73,1285602.8
+394,2026-05-01,Europe,Cloud,Storage,1369997.83,1331206.36
+395,2026-05-01,Europe,Data & AI,Analytics,1140155.94,1128601.81
+396,2026-05-01,Europe,Data & AI,AI Platform,1207213.16,1214542.53
+397,2026-05-01,Europe,Security,Identity,899636.7,946708.84
+398,2026-05-01,Europe,Security,Threat Protection,817795.52,852716.05
+399,2026-05-01,Europe,Productivity,Collaboration,929574.68,986699.17
+400,2026-05-01,Europe,Productivity,Automation,943566.72,987604.33
+401,2026-05-01,Asia Pacific,Cloud,Compute,1357301.9,1328543.74
+402,2026-05-01,Asia Pacific,Cloud,Storage,1425719.74,1525316.67
+403,2026-05-01,Asia Pacific,Data & AI,Analytics,1247848.2,1197082.5
+404,2026-05-01,Asia Pacific,Data & AI,AI Platform,1257635.62,1238602.71
+405,2026-05-01,Asia Pacific,Security,Identity,945227.11,955289.92
+406,2026-05-01,Asia Pacific,Security,Threat Protection,930742.12,913831.52
+407,2026-05-01,Asia Pacific,Productivity,Collaboration,989712.05,1020071.26
+408,2026-05-01,Asia Pacific,Productivity,Automation,1053565.51,1022341.11
+409,2026-06-01,North America,Cloud,Compute,1761897.01,1666180.45
+410,2026-06-01,North America,Cloud,Storage,1753570.39,1809122.84
+411,2026-06-01,North America,Data & AI,Analytics,1574738.14,1559290.33
+412,2026-06-01,North America,Data & AI,AI Platform,1539285.32,1611165.61
+413,2026-06-01,North America,Security,Identity,1211547.26,1216869.26
+414,2026-06-01,North America,Security,Threat Protection,1041663.53,1047182.11
+415,2026-06-01,North America,Productivity,Collaboration,1268036.09,1335319.4
+416,2026-06-01,North America,Productivity,Automation,1324838.07,1321181.27
+417,2026-06-01,Europe,Cloud,Compute,1287825.16,1287053.3
+418,2026-06-01,Europe,Cloud,Storage,1328145.47,1319243.21
+419,2026-06-01,Europe,Data & AI,Analytics,1168232.11,1121581.05
+420,2026-06-01,Europe,Data & AI,AI Platform,1134435.09,1209303.8
+421,2026-06-01,Europe,Security,Identity,832915.18,857945.61
+422,2026-06-01,Europe,Security,Threat Protection,875497.65,919911.2
+423,2026-06-01,Europe,Productivity,Collaboration,1003555.88,1055454.26
+424,2026-06-01,Europe,Productivity,Automation,931761.43,914212.59
+425,2026-06-01,Asia Pacific,Cloud,Compute,1467105.11,1523914.7
+426,2026-06-01,Asia Pacific,Cloud,Storage,1501956.47,1418848.54
+427,2026-06-01,Asia Pacific,Data & AI,Analytics,1172993.62,1198859.23
+428,2026-06-01,Asia Pacific,Data & AI,AI Platform,1344859.31,1438549.43
+429,2026-06-01,Asia Pacific,Security,Identity,982311.07,978790.76
+430,2026-06-01,Asia Pacific,Security,Threat Protection,884284.6,904081.27
+431,2026-06-01,Asia Pacific,Productivity,Collaboration,1112593.31,1110010.1
+432,2026-06-01,Asia Pacific,Productivity,Automation,1082592.2,1144781.84
