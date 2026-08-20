@@ -40,6 +40,27 @@ flowchart LR
 
 See [docs/architecture.md](docs/architecture.md) for component responsibilities and the Azure deployment mapping.
 
+
+## Demo
+
+### Grounded financial analysis
+
+FinSight AI combines structured financial metrics with retrieved business commentary to answer natural-language financial questions with grounded context and source references.
+
+![FinSight AI grounded financial analysis](docs/Screenshots/FinSight_Ground_Analysis.png)
+
+### Variance analysis
+
+FinSight AI can compare financial performance across business units and identify significant forecast variances.
+
+![FinSight AI variance analysis](docs/Screenshots/Variance_Analysis.png)
+
+### Automated testing
+
+The project includes automated tests covering the analytics engine, API, incremental ingestion, RAG pipeline, evaluation, and supporting components.
+
+![FinSight AI automated test results](docs/Screenshots/Test_Results.png)
+
 ## Repository structure
 
 ```text
